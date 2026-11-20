@@ -1,0 +1,5 @@
+# Allow-list for the public-push guard. It is read from main.
+#
+#   repo <name>    a name that files in this repository may use
+
+repo gorfmusic.com
