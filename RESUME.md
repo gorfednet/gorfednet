@@ -27,7 +27,7 @@ TD Invent, Wealth pillar. Managed experience design and kept business, technolog
 
 - Took on the unscoped Stock Lending Income Program. Led its design from a 30-user pilot to a live product.
 - Conceived auto-recall, which protects investors from predatory short sellers. Co-inventor on the 2 patents filed.
-- Set the content rules and the enterprise AI labelling standard on a customer-facing AI project.
+- Led design on TD Thematic Investing and directed the content rules and the enterprise AI labelling standard.
 
 **Experience Design Lead** · Jul 2018 – Aug 2022
 
