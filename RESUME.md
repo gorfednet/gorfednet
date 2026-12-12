@@ -1,10 +1,10 @@
 # Michael Duncan McArthur
 
-Design and product leader · Principal, 4th Culture
+Design & Product leader · Principal, 4th Culture · Builds with AI agents
 
 Toronto, ON · [gorfed.net](https://gorfed.net/) · [LinkedIn](https://www.linkedin.com/in/gorfed/) · [GitHub](https://github.com/gorfednet)
 
-I lead design and product teams and still build. At TD I managed experience design in Wealth. At Klick I owned product on a health-transport platform. Now I run 4th Culture and direct the AI agents that build its products.
+27 years of design and product work on hard problems in wealth, health and consumer brands. At TD and Klick I managed small teams and led their work. Now I run 4th Culture and direct the AI agents that build my products.
 
 ## Experience
 
@@ -12,10 +12,11 @@ I lead design and product teams and still build. At TD I managed experience desi
 
 Aug 2026 – present
 
-My practice. I lead every engagement and direct the AI agents that build.
+My practice for product strategy, design and delivery. I lead every engagement. AI agents do the building under my direction.
 
 - Shipped BinderCurve (10 trading card games, 16 languages) and MoonMan (iPhone, Android and web, 14 languages).
-- A UX assessment engine and a brief-to-proposal pipeline are also live.
+- Also live: a UX assessment engine, a brief-to-proposal pipeline and a cited site assistant. It answers with hosted Claude Haiku 5.5 and a deterministic fallback.
+- Published AI Use Levels 1.3 on 20 November 2026 (CC BY 4.0), an open framework for labelling how AI was used. My public UX analyses carry its tag.
 
 ### TD Bank Group
 
@@ -23,15 +24,17 @@ Jul 2018 – Aug 2026
 
 **Manager, Experience Design** · Aug 2022 – Aug 2026
 
-TD Invent, Wealth pillar. Managed experience design and kept business, technology, legal and brand behind one direction.
+TD Invent, Wealth pillar. The most senior hands-on craft leader on the team. Ran platforms from retail to institutional. Kept business, tech, legal and brand aligned.
 
+- People manager on WebBroker from mid-2022 to May 2024, with 3 direct reports and OKRs tied to department goals. Proposed better approval gates.
 - Took on the unscoped Stock Lending Income Program. Led its design from a 30-user pilot to a live product.
-- Conceived auto-recall, which protects investors from predatory short sellers. Co-inventor on the 2 patents filed.
+- Conceived auto-recall, which protects investors from predatory short sellers. Co-inventor on the 2 patents filed for it.
 - Led design on Thematic Investing and directed the content rules and the enterprise AI labelling standard.
 
 **Experience Design Lead** · Jul 2018 – Aug 2022
 
-- Led UX across WebBroker, Web Business Banking, Business Central, TD Asset Management, Global Investment Solutions, EasyWeb and MyInsurance.
+UX lead across 7 platforms. From March 2020 led teams through the pandemic. Documented remote-hire processes. Steadied the move to full remote.
+
 - Directed the contract team on TD Asset Management's site refresh. Moved GIC trading from phone-only to digital.
 
 ### Klick Health
@@ -40,15 +43,15 @@ Feb 2016 – Jan 2018
 
 **Director, Product Design** · Oct 2016 – Jan 2018
 
-KINETiQ, Klick's life sciences brand management platform.
+KINETiQ, Klick's regulated life sciences brand management platform.
 
-- Made the business case for a PM and a hybrid designer. Designed branch approvals and screenshot diffs.
+- Designed review automation for medical, legal and regulatory sign-off, with screenshot diffs that sped up approvals. Made the business case for a PM and a hybrid UX/UI designer.
 
 **Director, User Experience** · Feb 2016 – Oct 2016
 
-Circulation, non-emergency medical transport built with Uber and later Lyft.
+Circulation, non-emergency medical transport built with Uber and later Lyft. Also managed Klick's UX team.
 
-- With no product manager, owned the definition, backlog and acceptance from concept to launch.
+- With no product manager, owned the definition, backlog and acceptance from concept to launch. Designed for patients without a phone, which produced the dispatch layer Lyft later plugged into.
 - Reached 1,500 health facilities. LogistiCare acquired it in 2018.
 
 ### TowIt · President & Co-founder
@@ -61,7 +64,7 @@ Dec 2014 – Nov 2015
 
 Apr 2013 – Apr 2014
 
-- First product designer. Hired for the team and directed its work. Wrote the documentation system, the metrics and a 50-skill ladder with 4 levels.
+- First product designer, brought in to create the product design team. Hired for it and directed all of its work. Wrote the documentation system and a 50-skill ladder.
 - Clients included Chapters Indigo and C Spire.
 
 ### Blast Radius · Interaction Designer
@@ -69,7 +72,8 @@ Apr 2013 – Apr 2014
 Jul 2011 – Apr 2013
 
 - Linked client stakeholders with delivery teams for BMW, Land Rover, Nike, Microsoft, Hugo Boss and Novartis.
-- IA and UX architect for the MyBMW owner portal. Concept and experience architecture for Range Rover's launch iPad app. Interaction owner on Nike Pro Training × Sport Chek for 3 seasons.
+- IA and UX architect on the MyBMW owner portal and BMW's site-wide content strategy.
+- Interaction owner on Nike Pro Training × Sport Chek for 3 seasons. Proposed the QR-code wristbands that saved a Nike launch.
 
 ## Earlier
 
@@ -81,7 +85,8 @@ Jul 2011 – Apr 2013
 
 ## Expertise
 
-- Executive design leadership & stakeholder alignment
+- Design leadership & executive stakeholder alignment
+- People management & mentoring
 - User research & insight synthesis
 - Market, competitive & heuristic evaluation
 - Behavioural and product analytics
@@ -100,7 +105,11 @@ Jul 2011 – Apr 2013
 ## Lecturing and certification
 
 - George Brown, Sheridan · Guest lecturer
-- Accessibility Champion Network · AA certified, 2024
+- TD Accessibility Champions Network · AA certified, 2024
+
+## Recognition
+
+- Top 25 Creative Professionals · Marketing Magazine · 2009
 
 ## 2026 tooling & delivery stack
 
