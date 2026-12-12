@@ -29,7 +29,7 @@ TD Invent, Wealth pillar. The most senior hands-on craft leader on the team. Ran
 - People manager on WebBroker from mid-2022 to May 2024, with 3 direct reports and OKRs tied to department goals. Proposed better approval gates.
 - Took on the unscoped Stock Lending Income Program. Led its design from a 30-user pilot to a live product.
 - Conceived auto-recall, which protects investors from predatory short sellers. Co-inventor on the 2 patents filed for it.
-- Led design on Thematic Investing and directed the content rules and the enterprise AI labelling standard.
+- Architected the Thematic Investing experience, live on WebBroker. Set its rules for presenting AI output. Led design across UX, UI, content and development.
 
 **Experience Design Lead** · Jul 2018 – Aug 2022
 
